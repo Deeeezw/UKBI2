@@ -1,4 +1,4 @@
-# ukbi2
+# Quiro
 
-Project for Mobile Programming by Group 6
+Abandoned project... as for now.
 
